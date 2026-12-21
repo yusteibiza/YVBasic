@@ -1,0 +1,17 @@
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.exe
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.deps.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.runtimeconfig.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.runtimeconfig.dev.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\bin\Debug\net11.0\YVBasicRuntimeNative.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.AssemblyInfoInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.AssemblyInfo.cs
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.csproj.CoreCompileInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.sourcelink.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\refint\YVBasicRuntimeNative.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicRuntimeNative.genruntimeconfig.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\ref\YVBasicRuntimeNative.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Runtime.Native\obj\Debug\net11.0\YVBasicR.A90454A7.Up2Date

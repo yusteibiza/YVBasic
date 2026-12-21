@@ -1,0 +1,42 @@
+# Ignore build outputs and binaries
+/bin/
+/obj/
+
+# User-specific files
+*.user
+*.suo
+*.sdf
+*.cache
+
+# Test results
+TestResults/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE-specific settings
+*.vsconfig
+.vscode/
+
+# Compiled DLLs for runtime
+YVBasic.Runtime/bin/
+YVBasic.Runtime/obj/
+
+# Compiled DLLs for compiler
+YVBasic.Compiler/bin/
+YVBasic.Compiler/obj/
+
+# Compiled executable for IDE
+YVBasic/bin/
+YVBasic/obj/
+
+# Ficheros md
+AGENTS.md
+PHASES.md
+
+# Ficheros Basic
+*.bas
+*.frm
+*.vbp
+

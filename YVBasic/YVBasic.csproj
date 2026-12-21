@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>YVBasic</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\YVBasic.Compiler\YVBasic.Compiler.csproj" />
+    <ProjectReference Include="..\YVBasic.Parser\YVBasic.Parser.csproj" />
+    <ProjectReference Include="..\YVBasic.Runtime\YVBasic.Runtime.csproj" />
+
+  </ItemGroup>
+</Project>
