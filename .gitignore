@@ -1,42 +1,64 @@
-# Ignore build outputs and binaries
-/bin/
-/obj/
+# YVBasic .gitignore - Excluir archivos que no deben subirse a GitHub
 
-# User-specific files
-*.user
-*.suo
-*.sdf
-*.cache
-
-# Test results
-TestResults/
-
-# Temporary files
-*.tmp
+## Archivos binarios generados (compilación)
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.met
+*.res
+*.asm
+*.sbr
+*.iobj
+*_i.cxx
 *.log
 
-# IDE-specific settings
-*.vsconfig
-.vscode/
+## Directorios del compilador LLVM (no subidos hasta integración completa)
+LLVMCompiler/bin/
+LLVMCompiler/obj/
+LLVMCompiler/bis/
+LLVMCompiler/libs/
 
-# Compiled DLLs for runtime
-YVBasic.Runtime/bin/
-YVBasic.Runtime/obj/
+## Configuraciones de IDE y herramientas
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Compiled DLLs for compiler
-YVBasic.Compiler/bin/
-YVBasic.Compiler/obj/
+## Cache de NuGet temporal
+*.nupkg
+packages/*.nupkg
 
-# Compiled executable for IDE
-YVBasic/bin/
-YVBasic/obj/
+## Archivos de configuración específicos (excepto .git, .worktree-doc)
+IDE-YVBasic/*.user
+IDE-YVBasic/*.suo
+IDE-YVBasic/*.userprefs
 
-# Ficheros md
-AGENTS.md
-PHASES.md
+## Cuidado con archivos .exe/dll en directorios principales (excepción IDE-YVBasic bin/obj)
+# No subimos builds de runtime o compilador nativo sin versionar primero
 
-# Ficheros Basic
-*.bas
-*.frm
-*.vbp
+## Mantener lo que SÍ debe subir:
+# - YVBasic.Compiler/LLVMCompiler/Lexer/*.cpp, *.h    # Código fuente lexer
+# - YVBasic.Compiler/LLVMCompiler/Parser/*.cpp, *.h    # Código fuente parser  
+# - YVBasic.Compiler/RuntimeNative/runtime.cpp         # Runtime C++
+# - IDE-YVBasic/*.cs                                    # Fuente código .NET 11
+# - README.md, AGENTS.md, ROADMAP.md, TASKS.md        # Documentación oficial
 
+## Ejecutables de prueba o compilados externamente
+test_program.exe
+YVBasicDemo.exe
+*Test.exe
+*Stub*.exe
+
+## Logs y archivos temporales
+*.tmp
+*.temp
+*.bak
+.swp
+*~
+
+# Mantener .worktree-doc/ para documentación del proyecto

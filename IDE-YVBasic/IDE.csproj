@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework> <!-- .NET 11 como solicitado -->
+    <Nullable>enable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <PlatformTarget>x64</PlatformTarget> <!-- x64 nativo para binario PE32+ -->
+    <AssemblyName>YVBasic.IDE</AssemblyName>
+  </PropertyGroup>
+
+</Project>
