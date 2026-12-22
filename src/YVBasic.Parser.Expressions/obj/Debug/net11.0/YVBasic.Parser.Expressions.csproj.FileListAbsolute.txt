@@ -1,0 +1,13 @@
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\bin\Debug\net11.0\YVBasic.Parser.Expressions.deps.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\bin\Debug\net11.0\YVBasic.Parser.Expressions.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\bin\Debug\net11.0\YVBasic.Parser.Expressions.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.AssemblyInfoInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.AssemblyInfo.cs
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.csproj.CoreCompileInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.sourcelink.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\refint\YVBasic.Parser.Expressions.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic.Parser.Expressions.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\ref\YVBasic.Parser.Expressions.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.Parser.Expressions\obj\Debug\net11.0\YVBasic..F962C192.Up2Date

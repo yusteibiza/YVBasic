@@ -1,0 +1,5 @@
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\dist\IDE\Release\YVBasic.IDE.exe
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\dist\IDE\Release\YVBasic.IDE.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\dist\IDE\Release\YVBasic.IDE.deps.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\dist\IDE\Release\YVBasic.IDE.runtimeconfig.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\dist\IDE\Release\YVBasic.IDE.pdb

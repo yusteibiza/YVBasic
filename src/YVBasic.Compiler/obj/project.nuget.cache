@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "MPrboLHhMwA=",
+  "success": true,
+  "projectFilePath": "F:\\Programacion\\ProyectosPruebas\\Microsoft\\Plataforma .NET y .NET Core\\Proyectos\\IA\\gpt-oss\\YVBasic\\src\\YVBasic.Compiler\\YVBasic.Compiler.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AntonioYuste\\.nuget\\packages\\libllvm\\16.0.6\\libllvm.16.0.6.nupkg.sha512",
+    "C:\\Users\\AntonioYuste\\.nuget\\packages\\llvmsharp\\16.0.0\\llvmsharp.16.0.0.nupkg.sha512",
+    "C:\\Users\\AntonioYuste\\.nuget\\packages\\llvmsharp.interop\\16.0.0\\llvmsharp.interop.16.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "YVBasic.Compiler depende de LLVMSharp (>= 6.0.0), pero no se encontró LLVMSharp 6.0.0. LLVMSharp 16.0.0 se resolvió en su lugar.",
+      "projectPath": "F:\\Programacion\\ProyectosPruebas\\Microsoft\\Plataforma .NET y .NET Core\\Proyectos\\IA\\gpt-oss\\YVBasic\\src\\YVBasic.Compiler\\YVBasic.Compiler.csproj",
+      "warningLevel": 1,
+      "filePath": "F:\\Programacion\\ProyectosPruebas\\Microsoft\\Plataforma .NET y .NET Core\\Proyectos\\IA\\gpt-oss\\YVBasic\\src\\YVBasic.Compiler\\YVBasic.Compiler.csproj",
+      "libraryId": "LLVMSharp",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
+}

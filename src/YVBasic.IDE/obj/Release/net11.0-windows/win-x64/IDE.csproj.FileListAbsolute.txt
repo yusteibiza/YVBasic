@@ -1,0 +1,16 @@
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\bin\Release\net11.0-windows\win-x64\YVBasic.IDE.exe
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\bin\Release\net11.0-windows\win-x64\YVBasic.IDE.deps.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\bin\Release\net11.0-windows\win-x64\YVBasic.IDE.runtimeconfig.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\bin\Release\net11.0-windows\win-x64\YVBasic.IDE.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\bin\Release\net11.0-windows\win-x64\YVBasic.IDE.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.AssemblyInfoInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.AssemblyInfo.cs
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.csproj.CoreCompileInputs.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.sourcelink.json
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\YVBasic.IDE.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\refint\YVBasic.IDE.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\YVBasic.IDE.pdb
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.genruntimeconfig.cache
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\ref\YVBasic.IDE.dll
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\src\YVBasic.IDE\obj\Release\net11.0-windows\win-x64\IDE.csproj.Up2Date
