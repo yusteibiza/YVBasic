@@ -22,21 +22,22 @@ YVBasic.Compiler/RuntimeNative/tests/unit_tests_runtime.exe
 *.bak
 *.swp
 
-# Scripts de compilación (solo para desarrollo local)
-compile-runtime.bat
-compile-runtime.ps1
-compile.cmd
-run-tests.cmd
-compile-final.cmd
-test-compilar.cmd
-install-msvc.bat
-find-vs.cmd
-C:/temp/*.bat
-C:/temp/*.ps1
-YVBasic/test-compilar.cmd
-YVBasic/compile.cmd
-YVBasic/run-tests.cmd
-YVBasic/compilar-y-pruebas.bat
+# Scripts de compilación local - NO subir a GitHub
+YVBasic/*.ps1
+YVBasic/*.cmd
+YVBasic/*.bat
+YVBasic/test-compile-simple.bat
+YVBasic/run-runtime-tests.bat
+YVBasic/run-test.cmd
+YVBasic/run-tests-direct.cmd
+YVBasic/run-tests.ps1
+YVBasic/compile-and-run-v2.ps1
+YVBasic/compile-and-run.ps1
+YVBasic/compile-final.bat
+YVBasic/compile-final.ps1
+YVBasic/compile-simple.ps1
+YVBasic/final-compilation.cmd
+temp-output.txt
 
 # Archivos de configuración local (no share)
 *.user

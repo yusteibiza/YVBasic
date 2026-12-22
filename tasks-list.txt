@@ -1,0 +1,13 @@
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\build_script.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\llvm_integration.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\main_integration.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\main.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\CodeGen\code_gen.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\CodeGen\code_generator.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\CodeGen\codegen_llvm.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\Lexer\lexer_v2.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\Lexer\lexer.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\Lexer\main.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\Parser\parser_peg.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\Parser\parser.cpp
+F:\Programacion\ProyectosPruebas\Microsoft\Plataforma .NET y .NET Core\Proyectos\IA\gpt-oss\YVBasic\YVBasic.Compiler\LLVMCompiler\SemanticAnalyzer\semantic.cpp

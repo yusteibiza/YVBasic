@@ -10,3 +10,6 @@
 - No avanzar a otra fase si existen errores críticos pendientes.
 - Comprobar que todos los bucles del Parser consumen tokens.
 - Añadir pruebas de regresión para cada bloqueo corregido.
+- Está terminantemente prohibido declarar una funcionalidad como implementada,
+compilada o funcional sin evidencias verificables obtenidas mediante pruebas reales.
+Si no se puede comprobar, debe marcarse explícitamente como no verificada.
