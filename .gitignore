@@ -1,0 +1,65 @@
+# Archivos generados por compilación y dependencias
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.tmp_proj
+
+# Archivos de configuración de usuario y herramientas
+*.vs/
+*.sln.docstates
+*.userosscache
+*.resharper
+*.dotSettings
+
+# Archivos de configuración de IDE y herramientas externas
+*.pdb
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pch
+*.idb
+*.ilk
+
+# Archivos de configuración de proyectos y soluciones
+*.csproj.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.filters
+
+# Archivos de configuración de NuGet y dependencias
+packages/
+*.nupkg
+*.dll (en directorios de paquetes)
+*.exe (en directorios de paquetes)
+
+# Archivos de configuración de herramientas específicas
+.vscode/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Archivos de configuración de Git y herramientas de colaboración
+.git/
+.gitignore.swp
+.gitignore.bak
+
+# Archivos de configuración de pruebas y entornos
+TestResults/
+*.trx
+*.runsettings
+
+# Archivos de configuración de LLVM (si aplica)
+build/
+*.o
+*.bc
+*.ll
+*.llvm

@@ -7,8 +7,8 @@ namespace YVBasic.Compiler
 {
     public class Parser
     {
-        private readonly Lexer _lexer;
-        private Token _currentToken;
+        private readonly LexicalAnalyzer _lexer;
+        private LexicalAnalyzer.Token _currentToken;
 
         public Parser(Lexer lexer)
         {
@@ -30,9 +30,9 @@ namespace YVBasic.Compiler
         {
             switch (_currentToken.Type)
             {
-                case TokenType.Dim:
+                case LexicalAnalyzer.TokenType.Dim:
                     return ParseDim();
-                case TokenType.Sub:
+                case LexicalAnalyzer.TokenType.Sub:
                     return ParseSub();
                 default:
                     throw new Exception("Unexpected token type for statement");
@@ -41,32 +41,32 @@ namespace YVBasic.Compiler
 
         private StatementNode ParseSub()
         {
-            if (_currentToken.Type != TokenType.Sub)
+            if (_currentToken.Type != LexicalAnalyzer.TokenType.Sub)
                 throw new Exception("Expected 'Sub' token");
 
             _lexer.Advance(); // Consume 'Sub'
 
             var subName = _currentToken.Value;
-            if (_currentToken.Type != TokenType.Identifier)
+            if (_currentToken.Type != LexicalAnalyzer.TokenType.Identifier)
                 throw new Exception("Expected identifier after 'Sub'");
 
             _lexer.Advance(); // Consume identifier
 
-            if (_currentToken.Type != TokenType.OpenParen)
+            if (_currentToken.Type != LexicalAnalyzer.TokenType.OpenParen)
                 throw new Exception("Expected '(' after Sub name");
 
             _lexer.Advance(); // Consume '('
 
             var subNode = new SubNode { Name = subName };
 
-            while (_currentToken.Type != TokenType.CloseParen)
+            while (_currentToken.Type != LexicalAnalyzer.TokenType.CloseParen)
             {
                 _lexer.Advance(); // Consume parameters (simplified)
             }
 
             _lexer.Advance(); // Consume ')'
 
-            while (_currentToken.Type != TokenType.EndSub)
+            while (_currentToken.Type != LexicalAnalyzer.TokenType.EndSub)
             {
                 subNode.Statements.Add(ParseStatement());
             }

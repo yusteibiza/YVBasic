@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("YVBasic.Parser.Ast")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d08703da06732253c3416545f1fc6194bd7c2f4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55dce70629c24c875e7ee5885afc6ea92f58409f")]
 [assembly: System.Reflection.AssemblyProductAttribute("YVBasic.Parser.Ast")]
 [assembly: System.Reflection.AssemblyTitleAttribute("YVBasic.Parser.Ast")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
