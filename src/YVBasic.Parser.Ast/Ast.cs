@@ -18,6 +18,12 @@ namespace YVBasic.Parser.Ast
         public ExpressionNode Value { get; set; }
     }
 
+    public class SubNode : StatementNode
+    {
+        public string Name { get; set; }
+        public List<StatementNode> Statements { get; set; } = new List<StatementNode>();
+    }
+
     // Expressions
     public abstract class ExpressionNode : Node { }
 

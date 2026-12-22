@@ -4,4 +4,11 @@
     <TargetFramework>net11.0</TargetFramework>
     <RootNamespace>YVBasic.Compiler</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\YVBasic.Parser.Ast\YVBasic.Parser.Ast.csproj" />
+    <ProjectReference Include="..\YVBasic.Parser.Expressions\YVBasic.Parser.Expressions.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="LLVMSharp" Version="6.0.0" />
+  </ItemGroup>
 </Project>

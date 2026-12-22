@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>YVBasic.Lexer</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\YVBasic.Parser.Ast\YVBasic.Parser.Ast.csproj" />
+  </ItemGroup>
+</Project>
