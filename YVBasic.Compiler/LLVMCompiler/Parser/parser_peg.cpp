@@ -200,33 +200,162 @@ private:
         return Node("Until", currentToken.line, currentToken.column);
     }
     
-    // Parsear declaración de variable (Dim)
-    std::shared_ptr<AssignmentStatementNode> parseVariableDeclaration(const std::string& sourceCode) {
-        if (currentToken.type == YV::Lexer::TokenType::Identifier ||
-            currentToken.type == YV::Lexer::TokenType::DoubleLiteral) {
-            
-            // Identificador o literal como nombre de variable
-            std::shared_ptr<AssignmentStatementNode> varDecl = 
-                std::make_shared<AssignmentStatementNode>("Dim", currentToken.line, currentToken.column);
-            
-            // Asignar valor inicial si es literal
-            if (currentToken.type == YV::Lexer::TokenType::IntegerLiteral ||
-                currentToken.type == YV::Lexer::TokenType::DoubleLiteral) {
+    // Parsear declaración de variable (Dim) con soporte arrays, tipos y colecciones VB6
+    std::shared_ptr<AssignmentStatementNode> parseVariableDeclaration(const std& sourceCode) {
+        auto tokens = lexer.getTokens();
+        
+        for (const auto& token : tokens) {
+            if (token.value.find("Dim") == 0 || 
+                token.type == YV::Lexer::TokenType::Identifier && token.line <= currentToken.line + 10) {
                 
-                auto tokens = lexer.getTokens();
-                for (const auto& token : tokens) {
-                    if (token.value.find("Dim") != std::string::npos ||
-                        token.value.find("=") != std::string::npos) {
-                        
-                        varDecl->variableName = token.value;
-                    }
+                // 1. Identificar nombre variable y tipo VB6
+                std::shared_ptr<AssignmentStatementNode> varDecl = 
+                    std::make_shared<AssignmentStatementNode>("Dim", currentToken.line, currentToken.column);
+                
+                varDecl->variableName = token.value;
+                
+                // 2. Detectar si es array: Dim arr(5), Dim arr() - VB6 usa sintaxis Dim(x,y)
+                if (token.value.find("(") != std::string::npos && token.value.find(")") != std::string::npos) {
+                    varDecl->isArray = true; // Array multi-dimensiónal Dim(name)(max) o Dim(name,x,y)
+                    // Extraer dimensiones desde tokens subsiguientes: Dim(name)(5)(10)
+                } else {
+                    varDecl->isArray = false;
                 }
+                
+                // 3. Detectar tipo explícito: As Integer, As String, etc.  
+                if (token.value.find("As") != std::string::npos) {
+                    varDecl->typeName = extractTypeString(token.value);
+                    varDecl->variableType = extractVB6Type(token.value);
+                } else {
+                    varDecl->variableType = DataType::Variant; // Default VB6 Variant
+                    varDecl->typeName = "";
+                }
+                
+                // 4. Detectar colecciones: Dim col As Collection, Set obj = CreateObject(...)  
+                if (token.value.find("Collection") != std::string::npos || 
+                    token.value.find("CreateObject") != std::string::npos) {
+                    varDecl->isCollection = true;
+                    varDecl->variableType = DataType::Variant; // Colecciones siempre Variant VB6
+                } else if (token.value.find("List") != std::string::npos || 
+                           token.value.find("ListBox") != std::string::npos) {
+                    varDecl->isCollection = true;
+                    varDecl->variableType = DataType::Integer; // Items ListBox Integer por defecto VB6
+                }
+                
+                return varDecl;
             }
-            
-            return varDecl;
         }
         
         return std::make_shared<AssignmentStatementNode>("Var", currentToken.line, currentToken.column);
+    }
+    
+    // Parsear declaración de array con dimensiones explícitas: Dim arr(10), Dim arr(x,y)
+    ArrayVariableDeclaration parseArrayDeclaration(const std::string& sourceCode) {
+        auto tokens = lexer.getTokens();
+        
+        for (const auto& token : tokens) {
+            if (token.value.find("Dim") == 0) {
+                // Parsear sintaxis VB6: Dim name(10), Dim name(x,y)  
+                ArrayVariableDeclaration arrayDecl(token.value, currentToken.line, currentToken.column);
+                
+                // Extraer dimensiones entre paréntesis Dim(name)(max)
+                size_t firstParen = token.value.find("(");
+                size_t lastParen = token.value.rfind(")");
+                
+                if (firstParen != std::string::npos && lastParen != std::string::npos && lastParen > firstParen) {
+                    std::string boundsStr = token.value.substr(firstParen + 1, lastParen - firstParen - 1);
+                    
+                    // Si hay un solo paréntesis: Dim(name)(5) -> array(5)
+                    // Si múltiples paréntesis separados por coma: Dim(x,y) -> array multi-dimensiónal VB6
+                    
+                    // Dividir bounds por comas para extraer cada dimensión (VB6 soporta Dim(x,y,z))  
+                    std::vector<std::string> boundsList = splitByComma(boundsStr);
+                    
+                    for (const auto& bound : boundsList) {
+                        try {
+                            int32_t dimSize = parseInt(bound.trim());
+                            if (bound.find("*") != std::string::npos) {
+                                // Dim(name)(*) - tamaño automático VB6 - usar default
+                                arrayDecl.dimensions.push_back(0); // Auto-size (dynamic)
+                            } else {
+                                arrayDecl.dimensions.push_back(dimSize);
+                            }
+                        } catch (...) {
+                            // Bounds no numérico, tratar como string
+                            std::cout << "Warning: Array bounds no numérico - " << bound << std::endl;
+                        }
+                    }
+                    
+                    // Extraer tipo explícito si declarado As Integer, As String
+                } else if (token.value.find("As") != std::string::npos) {
+                    // Asignar tipo explícito al elemento del array  
+                }
+                
+                return arrayDecl;
+            }
+        }
+        
+        ArrayVariableDeclaration defaultArray("", currentToken.line, currentToken.column);
+        return defaultArray;
+    }
+    
+    // Split string by comma para extraer dimensiones múltiples Dim(x,y,z)
+    std::vector<std::string> splitByComma(const std::string& str) {
+        std::vector<std::string> parts;
+        std::string current;
+        for (char c : str) {
+            if (c == ',') {
+                parts.push_back(current);
+                current = "";
+            } else {
+                current += c;
+            }
+        }
+        if (!current.empty()) parts.push_back(current);
+        return parts;
+    }
+    
+    // Extraer tipo explícito VB6 desde cadena: "As Integer", "As String", etc.  
+    std::string extractTypeString(const std::string& tokenValue) {
+        size_t asPos = tokenValue.find("As");
+        if (asPos == std::string::npos) return "";
+        
+        size_t typeEnd = tokenValue.find_first_of(", "); // Fin tipo antes de coma/espacio
+        std::string typeName;
+        if (typeEnd != std::string::npos) {
+            typeName = tokenValue.substr(asPos + 2, typeEnd - asPos - 2).trim();
+        } else {
+            // Si no hay terminador, tomar resto hasta espacio final
+            size_t wordEnd = tokenValue.find_last_of(" \n\r\t");
+            if (wordEnd != std::string::npos) {
+                typeName = tokenValue.substr(asPos + 2, wordEnd - asPos - 2);
+            } else {
+                typeName = tokenValue.substr(asPos + 2);
+            }
+        }
+        
+        return typeName;
+    }
+    
+    // Intentar parsear entero simple
+    int32_t parseInt(const std::string& str) {
+        try {
+            return std::stoi(str);
+        } catch (...) {
+            throw "No es un número válido";
+        }
+    }
+    
+    // Extraer tipo explícito VB6 desde cadena: "As Integer", "As String", etc.
+    DataType extractVB6Type(const std::string& tokenValue) {
+        if (tokenValue.find("Integer") != std::string::npos) return DataType::Integer;
+        if (tokenValue.find("Long") != std::string::npos) return DataType::Long;
+        if (tokenValue.find("Single") != std::string::npos) return DataType::Single;
+        if (tokenValue.find("Double") != std::string::npos) return DataType::Double;
+        if (tokenValue.find("String") != std::string::npos) return DataType::String;
+        if (tokenValue.find("Boolean") != std::string::npos) return DataType::Boolean;
+        if (tokenValue.find("Variant") != std::string::npos) return DataType::Variant;
+        return DataType::Integer; // Default VB6 Integer para variables no declaradas
     }
     
     // Parsear expresión (asignación)

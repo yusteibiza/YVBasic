@@ -9,4 +9,10 @@
     <AssemblyName>YVBasic.IDE</AssemblyName>
   </PropertyGroup>
 
+  <!-- Referencias WinForms para diseñador drag & drop controles VB6 -->
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
 </Project>

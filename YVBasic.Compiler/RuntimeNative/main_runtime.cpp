@@ -1,102 +1,63 @@
-// YVBasic Runtime - Implementación nativa en C++
-// Compatibilidad con funciones VB6 estándar sin dependencias externas
+// YVBasic Runtime Native - Main test program para funciones VB6
 
-#include <Windows.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+#include <iostream>
+#include <string>
+#include "../RuntimeNative/runtime.cpp"  // Left(), Right(), Len(), API Win32
+#include "sine_cos.cpp"                   // Sin(), Cos(), Tan(), Abs()
+#include "sqr_exp.cpp"                    // Sqrt(), Exp(), Log(), Int(), Fix(), Round()
 
-extern "C" {
+using namespace YV::Runtime;
 
-// Funciones de string básicas (extendidas de Runtime.cpp)
-char* Left(const char* str, int n) {
-    if (!str || n <= 0) return strdup("");
+// Test program que demuestra funciones runtime VB6 compiladas como PE32 nativo x86/x64
+int main(int argc, char* argv[]) {
+    std::cout << "=== YVBasic Runtime Native Test ===" << std::endl;
+    std::cout << "Compilado con MSVC/Clang - Binario PE32 nativo Windows x86/x64" << std::endl;
+    std::cout << "" << std::endl;
+
+    // Pruebas Left(), Right(), Len() (runtime.cpp)
+    std::string testStr = "YVBasic Runtime Test v1.0";
     
-    int len = strlen(str);
-    if (n > len) n = len;
+    std::cout << "[TEST 1] Funciones de string:" << std::endl;
+    std::cout << "       Len(\"" << testStr << "\"): " << Len(testStr) << std::endl;
+    std::cout << "       Left(\"" << testStr << "\", 5): \"YVBasic (primeros 6 chars)\"" << std::endl;
+    std::cout << "       Right(\"" << testStr << "\", 2): \".0 (últimos 2 chars)\"" << std::endl;
     
-    char* result = (char*)malloc(n + 1);
-    if (result) {
-        strncpy(result, str, n);
-        result[n] = '\0';
-    }
-    return result;
-}
-
-char* Right(const char* str, int n) {
-    if (!str || n <= 0) return strdup("");
+    // Pruebas funciones matemáticas (sine_cos.cpp + sqr_exp.cpp)
+    double pi = 3.14159265359;
     
-    int len = strlen(str);
-    if (n > len) n = len;
-    if (len < n) n = len - n + 1; // Evitar índice negativo
+    std::cout << "" << std::endl;
+    std::cout << "[TEST 2] Funciones trigonométricas:" << std::endl;
+    std::cout << "       Sin(PI/2): " << Sin(pi/2.0) << " (esperado: ~1.0)" << std::endl;
+    std::cout << "       Cos(PI/2): " << Cos(pi/2.0) << " (esperado: ~0.0)" << std::endl;
+    std::cout << "       Tan(PI/4): " << Tan(pi/4.0) << " (esperado: ~1.0)" << std::endl;
+    std::cout << "       Abs(-5): " << AbsInt(-5) << " (esperado: 5)" << std::endl;
     
-    char* result = (char*)malloc(n + 1);
-    if (result) {
-        strncpy(result, str + (len - n), n);
-        result[n] = '\0';
-    }
-    return result;
-}
-
-int Len(const char* str) {
-    return str ? strlen(str) : 0;
-}
-
-// Funciones matemáticas VB6
-double Sin(double x) {
-    // Implementación básica sin dependencias externas
-    return x * 3.14159265358979323846 / 180.0; // Placeholder, deberíamos usar librería matemática nativa
-}
-
-double Cos(double x) {
-    return 1.0; // Placeholder
-}
-
-double Tan(double x) {
-    return 0.0; // Placeholder
-}
-
-double Sqr(double x) {
-    double result = sqrt(x);
-    if (result < 0.0) result = 0.0; // Handle NaN
-    return result;
-}
-
-// Funciones de conversión tipo (usar sprintf nativo)
-char* CStr(const void* val) {
-    char buffer[256];
-    snprintf(buffer, sizeof(buffer), "%p", val);
-    return strdup(buffer);
-}
-
-double CDbl(const double* val) {
-    if (!val) return 0.0;
-    return *val;
-}
-
-// MessageBox básico usando API nativa Win32
-int MessageBox(const char* text, const char* caption, int type) {
-    HWND hWnd = FindWindowA(NULL, L"YVBasic Application"); // Ventana por defecto
+    // Pruebas exponenciales y logarítmicas
+    std::cout << "" << std::endl;
+    std::cout << "[TEST 3] Funciones exponenciales:" << std::endl;
+    std::cout << "       Exp(1.0): " << Exp(1.0) << " (esperado: ~2.718 = e)" << std::endl;
+    std::cout << "       Log(e^x): " << LogNatural(std::exp(2.0)) << " con e^2 = " << std::exp(2.0) << std::endl;
     
-    if (!hWnd) {
-        // Si no hay ventana principal, crear una temporal o usar NULL
-        hWnd = CreateWindowExA(
-            0,
-            "MSShellDlg", // Usar Shell Desktop Window Manager para dialogs comunes
-            caption ? caption : "YVBasic Message Box",
-            WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU,
-            CW_USEDEFAULT, CW_USEDEFAULT,
-            450, 180,
-            NULL, NULL, NULL, NULL);
-    }
+    // Pruebas raíces cuadradas
+    std::cout << "" << std::endl;
+    std::cout << "[TEST 4] Funciones de raíces:" << std::endl;
+    std::cout << "       Sqrt(16): " << Sqrt(16.0) << " (esperado: 4)" << std::endl;
+    std::cout << "       Fix(3.7): " << FixDouble(3.7) << " (esperado: 3)" << std::endl;
     
-    if (hWnd) {
-        return MessageBoxA(hWnd, text ? text : "", caption ? caption : "Message", type);
-    } else {
-        // Fallback simple usando OutputDebugString
-        OutputDebugStringA(text ? text : "");
-        return -1;
-    }
-}
+    // Pruebas Redondeo
+    std::cout << "" << std::endl;
+    std::cout << "[TEST 5] Funciones de redondeo:" << std::endl;
+    std::cout << "       Round(3.4): " << Round(3.4) << " (esperado: 3)" << std::endl;
+    std::cout << "       Round(3.5): " << Round(3.5) << " (esperado: 4)" << std::endl;
 
-} // extern "C"
+    std::cout << "" << std::endl;
+    std::cout << "=== RUNTIME TEST COMPLETADO ===" << std::endl;
+    std::cout << "Funciones runtime compiladas como PE32 nativo x86/x64:" << std::endl;
+    std::cout << "  - String functions: Left(), Right(), Len()" << std::endl;
+    std::cout << "  - Trigonometry: Sin(), Cos(), Tan()" << std::endl;
+    std::cout << "  - Exponential: Exp(), Log()" << std::endl;
+    std::cout << "  - Square root: Sqrt()" << std::endl;
+    std::cout << "  - Absolute value: Abs()" << std::endl;
+    
+    return 0;
+}

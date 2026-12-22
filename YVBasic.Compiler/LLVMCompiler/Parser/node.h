@@ -49,10 +49,36 @@ struct UnaryExpressionNode : public Node {
 // AssignmentStatementNode
 struct AssignmentStatementNode : public Node {
     std::string variableName;
-    std::vector<std::shared_ptr<Node>> expression;
+    DataType variableType = DataType::Variant;       // Integer, Long, String, Variant, etc.
+    bool isArray = false;                             // Array Dim(name) o Dim(name,x,y)  
+    int arrayDim1 = 0;                                // Dim(name)(max) primera dimensión
+    int arrayDim2 = 0;                                // Dim(name,x,y) segunda dimensión
+    std::string typeName = "";                        // As Integer, As String literal tipo VB6
+    bool isCollection = false;                        // Collection, List (VB6 ListBox/ListBox)
     
     AssignmentStatementNode(const std::string& var, int32_t line, int32_t col)
         : Node(var, line, col), variableName(var) {}
+};
+
+// ArrayVariableDeclaration - Declaración de array VB6 con múltiples dimensiones
+struct ArrayVariableDeclaration : public Node {
+    std::string arrayName;                            // Nombre base del array (sin dimensiones)
+    std::vector<int32_t> dimensions;                  // Vec dim: Dim(name)(5) -> [5] o Dim(x,y) -> [x,y]
+    DataType elementType = DataType::Variant;          // Elemento tipo (Integer, String, Variant)
+    bool hasDefault = true;                           // Array con dimensiones predeterminadas VB6
+    
+    ArrayVariableDeclaration(const std::string& arrName, int32_t line, int32_t col)
+        : Node(arrName, line, col), arrayName(arrName) {}
+};
+
+// CollectionDeclaration - Colección VB6: Dim col As New Collection, Set obj = CreateObject(...)
+struct CollectionDeclaration : public Node {
+    std::string collectionName;                       // Nombre colección
+    DataType targetType = DataType::Variant;           // Type de elemento Collection/List
+    bool isNew = true;                                // As New inicializado inmediatamente VB6
+    
+    CollectionDeclaration(const std::string& collName, int32_t line, int32_t col)
+        : Node(collName, line, col), collectionName(collName) {}
 };
 
 // ProcedureDeclarationNode
