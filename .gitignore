@@ -1,62 +1,29 @@
-# ==============================================================================
-# YVBasic v1.0 - .gitignore
-# Archivos que NO deben subirse a GitHub
-# ==============================================================================
-
-# Compilados C++ (binarios)
-YVBasic.Compiler/RuntimeNative/runtime_test.exe
-YVBasic.Compiler/RuntimeNative/tests/unit_tests_runtime.exe
-*.exe
-*.lib
-*.obj
-*.pdb
-*.ilk
-*.exp
-*.sbr
-
-# Archivos de compilación temporales
-*.*.tmp
-~*.nc
-.suo
-.swp
-*.bak
-*.swp
-
-# Scripts de compilación local - NO subir a GitHub
-YVBasic/*.ps1
-YVBasic/*.cmd
-YVBasic/*.bat
-YVBasic/test-compile-simple.bat
-YVBasic/run-runtime-tests.bat
-YVBasic/run-test.cmd
-YVBasic/run-tests-direct.cmd
-YVBasic/run-tests.ps1
-YVBasic/compile-and-run-v2.ps1
-YVBasic/compile-and-run.ps1
-YVBasic/compile-final.bat
-YVBasic/compile-final.ps1
-YVBasic/compile-simple.ps1
-YVBasic/final-compilation.cmd
-temp-output.txt
-
-# Archivos de configuración local (no share)
-*.user
-env.local
-.env
-
-# Logs locales
-*.log
-
-# IDE Visual Studio
-.vs/
+# Salidas de proyectos y distribución
 bin/
 obj/
+TestResults/
+/.vs/
+/dist/
+/.tmp/
 
-# Archivos generados por scripts PowerShell temporales
-F:/temp/*.cmd
-F:/Programacion/*/temp/*
+# Intermedios de MSVC y diagnóstico
+*.obj
+*.exp
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.pdb
+*.tlog
+*.binlog
+*.log
+*.cache
+*.tmp
+*.user
+*.suo
 
-# Backup files
-*.orig
-*.old
-~*
+# Residuos de comandos ejecutados directamente en la raíz.
+# No ocultar ejecutables, DLL o librerías legítimas dentro de los proyectos.
+/*.exe
+/*.dll
+/*.lib
