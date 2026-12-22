@@ -1,0 +1,61 @@
+# ==============================================================================
+# YVBasic v1.0 - .gitignore
+# Archivos que NO deben subirse a GitHub
+# ==============================================================================
+
+# Compilados C++ (binarios)
+YVBasic.Compiler/RuntimeNative/runtime_test.exe
+YVBasic.Compiler/RuntimeNative/tests/unit_tests_runtime.exe
+*.exe
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.sbr
+
+# Archivos de compilación temporales
+*.*.tmp
+~*.nc
+.suo
+.swp
+*.bak
+*.swp
+
+# Scripts de compilación (solo para desarrollo local)
+compile-runtime.bat
+compile-runtime.ps1
+compile.cmd
+run-tests.cmd
+compile-final.cmd
+test-compilar.cmd
+install-msvc.bat
+find-vs.cmd
+C:/temp/*.bat
+C:/temp/*.ps1
+YVBasic/test-compilar.cmd
+YVBasic/compile.cmd
+YVBasic/run-tests.cmd
+YVBasic/compilar-y-pruebas.bat
+
+# Archivos de configuración local (no share)
+*.user
+env.local
+.env
+
+# Logs locales
+*.log
+
+# IDE Visual Studio
+.vs/
+bin/
+obj/
+
+# Archivos generados por scripts PowerShell temporales
+F:/temp/*.cmd
+F:/Programacion/*/temp/*
+
+# Backup files
+*.orig
+*.old
+~*
